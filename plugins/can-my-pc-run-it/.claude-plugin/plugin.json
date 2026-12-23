@@ -1,7 +1,7 @@
 {
   "name": "can-my-pc-run-it",
-  "version": "1.0.0",
-  "description": "Ask Claude which free AI models your own PC can run. Reads your graphics card, memory and disk space, then answers in plain English.",
+  "version": "1.0.1",
+  "description": "Ask Claude which free AI models your own Windows PC can run. Reads your graphics card, memory and disk space, then answers in plain English.",
   "author": {
     "name": "Same Day AI",
     "url": "https://samedayai.co"

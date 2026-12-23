@@ -47,10 +47,9 @@ Rules:
 - If the model isn't in the list, say that first and ask if they meant another name. Don't guess its size.
 - Follow everything in `notes`.
 - Say "graphics card memory", not "VRAM", the first time. Leave out words like quantization, tokens and context, and `file_version`, unless they use them first.
-- Finish with these lines, so the person can see their score and knows where the numbers came from:
-  - `See your PC's score, share it or challenge a friend: [your result on Same Day AI](<share_page>)`. Skip this line if `share_page` is empty. Never open the link for them.
-  - `Full details: [<model name> on Same Day AI](<page>)`, using the model's `page`
-  - `Checked with Can My PC Run It?, a free tool by [Same Day AI](https://samedayai.co). Model list updated <model_list_updated>.`
+- End your first answer with where the numbers came from and where to see more. Leave this out of follow-up answers, or if the person asks for a shorter reply:
+  - `Your PC's score, to keep or share: [your result on Same Day AI](<share_page>)`. Skip this line if `share_page` is empty. Never open the link for them.
+  - `Source: [<model name>](<page>), Same Day AI model list, updated <model_list_updated>.`
 
 ## 3. If they want to install it
 
