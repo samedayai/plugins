@@ -1,0 +1,23 @@
+{
+  "name": "can-my-pc-run-it",
+  "version": "1.0.0",
+  "description": "Ask Claude which free AI models your own PC can run. Reads your graphics card, memory and disk space, then answers in plain English.",
+  "author": {
+    "name": "Same Day AI",
+    "url": "https://samedayai.co"
+  },
+  "homepage": "https://samedayai.co/tools/can-my-pc-run-ai",
+  "license": "MIT",
+  "keywords": [
+    "local-ai",
+    "llm",
+    "gpu",
+    "vram",
+    "ollama"
+  ],
+  "repository": "https://github.com/samedayai/plugins",
+  "documentationUrl": "https://samedayai.co/plugins",
+  "supportUrl": "https://samedayai.co/contact",
+  "privacyPolicyUrl": "https://samedayai.co/privacy",
+  "termsOfServiceUrl": "https://samedayai.co/terms"
+}

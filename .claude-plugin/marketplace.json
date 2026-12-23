@@ -1,0 +1,14 @@
+{
+  "name": "samedayai",
+  "owner": {
+    "name": "Same Day AI"
+  },
+  "plugins": [
+    {
+      "name": "can-my-pc-run-it",
+      "source": "./plugins/can-my-pc-run-it",
+      "description": "Ask Claude which free AI models your own PC can run. Reads your graphics card, memory and disk space, then answers in plain English."
+    }
+  ],
+  "description": "Small, free, useful Claude plugins from Same Day AI."
+}
