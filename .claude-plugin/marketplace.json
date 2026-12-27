@@ -8,6 +8,11 @@
       "name": "can-my-pc-run-it",
       "source": "./plugins/can-my-pc-run-it",
       "description": "Ask Claude which free AI models your own PC can run. Reads your graphics card, memory and disk space, then answers in plain English."
+    },
+    {
+      "name": "short-video-kit",
+      "source": "./plugins/short-video-kit",
+      "description": "Five skills for short videos: new ideas, a stronger opening, a shot list, one look for every picture, and an honest check before you post."
     }
   ],
   "description": "Small, free, useful Claude plugins from Same Day AI."

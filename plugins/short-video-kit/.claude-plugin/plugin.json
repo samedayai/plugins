@@ -1,0 +1,24 @@
+{
+  "name": "short-video-kit",
+  "version": "1.0.0",
+  "description": "Five skills for short videos: fresh ideas from a video that worked, a stronger opening, a shot list, one look for every picture, and an honest check before you post.",
+  "author": {
+    "name": "Same Day AI",
+    "url": "https://samedayai.co"
+  },
+  "homepage": "https://samedayai.co/plugins/short-video-kit",
+  "license": "MIT",
+  "keywords": [
+    "short-video",
+    "youtube-shorts",
+    "reels",
+    "tiktok",
+    "video-prompts",
+    "storyboard"
+  ],
+  "repository": "https://github.com/samedayai/plugins",
+  "documentationUrl": "https://samedayai.co/plugins/short-video-kit",
+  "supportUrl": "https://samedayai.co/contact",
+  "privacyPolicyUrl": "https://samedayai.co/privacy",
+  "termsOfServiceUrl": "https://samedayai.co/terms"
+}

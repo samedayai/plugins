@@ -20,3 +20,18 @@ It reads four things on your computer (graphics card, memory, processor, free di
 - **Speeds are estimates**, worked out from your card's memory speed. They are not tests.
 
 Read the whole script before you run it: [check.ps1](plugins/can-my-pc-run-it/skills/can-my-pc-run-it/scripts/check.ps1)
+
+## Short Video Kit
+
+Five skills for Shorts, Reels and TikTok: new ideas from a video that worked, a stronger opening, a timed shot list, one look for every picture, and an honest check before you post.
+
+Ask Claude: *"What should I post next?"*, *"Make a shot list for this script"* or *"Is this video ready to post?"*
+
+```
+/plugin marketplace add samedayai/plugins
+/plugin install short-video-kit@samedayai
+```
+
+- Works on Windows, Mac and Linux. With [ffmpeg](https://ffmpeg.org) installed, the check looks at the video file itself. Without it, send screenshots and the script.
+- No Claude Code? Copy a skill from [our page](https://samedayai.co/plugins/short-video-kit) into any AI chat.
+- It doesn't promise views, copy other people's videos or make up facts.
