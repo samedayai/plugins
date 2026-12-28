@@ -43,6 +43,8 @@ Rules:
 - If a model needs more memory, say how much is missing and name one that does run.
 - Describe speed with the words in `speed` and always say "should feel", because it is an estimate and not a test. Only give the number if they ask. If `notes` says not to quote a speed, don't.
 - If `shares_normal_memory` is there, say the speed is less certain and suggest closing other programs.
+- If `needs_fast_ssd` is there, say it needs a fast SSD.
+- If `ollama_note` is there, don't suggest Ollama for that file. Suggest LM Studio.
 - A model's own `note` is background. Use it only if it changes your advice.
 - If the model isn't in the list, say that first and ask if they meant another name. Don't guess its size.
 - Follow everything in `notes`.
